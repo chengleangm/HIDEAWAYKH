@@ -1,0 +1,1 @@
+export const events=[{day:'THURSDAY',name:'HIDEAWAY SESSIONS',artist:'SELECTORS TBA',time:'8:30PM'},{day:'FRIDAY',name:'THE SHADOWS',artist:'GUEST DJ TBA',time:'9PM'},{day:'SATURDAY',name:'LATE NIGHT',artist:'RESIDENTS + FRIENDS',time:'9PM'},{day:'SUNDAY',name:'DJ TAKEOVER',artist:'LINEUP TBA',time:'8:30PM'}];

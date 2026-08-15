@@ -1,0 +1,3 @@
+.hero h1{opacity:1!important;transform:none!important;animation:heroReveal .8s both}
+@keyframes heroReveal{from{opacity:0;transform:translateY(45px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.hero h1{animation:none}}
